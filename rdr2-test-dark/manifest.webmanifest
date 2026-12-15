@@ -1,7 +1,7 @@
 {
   "id": "./rdr2-test-dark",
-  "name": "RDR2 — Тёмная иконка",
-  "short_name": "RDR2 Тёмная",
+  "name": "RDR2 PS",
+  "short_name": "RDR2 PS",
   "lang": "ru",
   "description": "Шпаргалка управления RDR2 для геймпада PlayStation",
   "start_url": "./",
